@@ -1,5 +1,18 @@
 # История изменений / Changelog
 
+## [0.7.4](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.4) · Запуск и проверка входящих / Startup and inbox checks
+
+- При запуске Pidjmail проверяет входящие. Полное сканирование папок выполняется только при необходимости.
+- Фоновые проверки входящих используют индекс папок каждого ящика. Если изменений нет, Pidjmail пропускает повторную запись профиля.
+
+- Pidjmail checks the inbox at startup and scans all folders only when needed.
+- Background inbox checks reuse each account’s folder index and skip writing the profile again when nothing has changed.
+
+## [0.7.3](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.3) · Черновики и работа с почтой / Drafts and mail
+
+- Черновики синхронизируются с папкой ящика. Добавлены поиск по папке, перестановка папок, форматирование и исправление орфографии в письме.
+- Drafts sync with the mailbox Drafts folder. You can search within a folder, reorder folders, format messages and apply spelling suggestions.
+
 ## [0.7.2](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.2) · Память, скорость и скачивание / Memory, speed and downloads
 
 - Чаты, которые сейчас не открыты, через минуту выгружаются из памяти. Вход сохраняется, чат загрузится заново при открытии. Чтобы уведомления чатов приходили постоянно, включите «Настройки → Память → Держать чаты загруженными».

@@ -8,14 +8,10 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 
 ![Pidjmail in English with sample mail](pidjmail-modern-en.png)
 
-## New in 0.7.2
+## New in 0.7.4
 
-- Chats you are not viewing are unloaded from memory after a minute. You stay signed in, and a chat loads again when you open it. For live chat notifications, turn on Settings → Memory → Keep chats loaded.
-- YouTube and cloud drives in the background also free memory after a minute. Mail data takes less memory.
-- Messages and attachments opened one after another open faster: the mail server connection is reused.
-- Scanned drawings in PDFs no longer shimmer when reduced, and images are no longer cut off at the bottom when zoomed.
-- Saving an attachment or an archive shows progress in the corner and a Show in folder button.
-- The Memory section shows what the main process holds and names every process by what it shows.
+- Pidjmail checks the inbox at startup and scans all folders only when needed.
+- Background inbox checks reuse each account’s folder index and skip writing the profile again when nothing has changed.
 
 ## Features
 

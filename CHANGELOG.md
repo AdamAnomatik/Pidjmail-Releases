@@ -1,5 +1,15 @@
 # История изменений / Changelog
 
+## [0.7.5](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.5) · Чтение почты и YouTube / Mail reading and YouTube
+
+- Письмо с одной автоподписью больше не попадает в черновики. Непрочитанное письмо открывается в области чтения и остаётся на экране после прочтения.
+- «Входящие» и «Отправленные» закреплены над списком папок. В свёрнутой панели видны папки и счётчики. Действия с письмом доступны при наведении и с клавиатуры.
+- Сокращены повторные загрузки оформленных писем. При открытии YouTube и сохранении входа приложение выполняет меньше фоновой работы с почтой.
+
+- A new message containing only your automatic signature no longer creates a draft. Selecting an unread message opens it in the reader and keeps it there after it is marked as read.
+- Inbox and Sent stay in view when you scroll. The collapsed sidebar shows folders and their counts. Hover over the message toolbar or focus it with the keyboard to reveal its actions.
+- Formatted messages need fewer repeat downloads. Opening YouTube and saving its sign-in now trigger less background mail processing.
+
 ## [0.7.4](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.4) · Запуск и проверка входящих / Startup and inbox checks
 
 - При запуске Pidjmail проверяет входящие. Полное сканирование папок выполняется только при необходимости.

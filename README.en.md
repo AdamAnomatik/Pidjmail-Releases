@@ -8,10 +8,11 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 
 ![Pidjmail in English with sample mail](pidjmail-modern-en.png)
 
-## New in 0.7.4
+## New in 0.7.5
 
-- Pidjmail checks the inbox at startup and scans all folders only when needed.
-- Background inbox checks reuse each account’s folder index and skip writing the profile again when nothing has changed.
+- A new message containing only your automatic signature no longer creates a draft. Selecting an unread message opens it in the reader and keeps it there after it is marked as read.
+- Inbox and Sent stay in view when you scroll. The collapsed sidebar shows folders and their counts. Hover over the message toolbar or focus it with the keyboard to reveal its actions.
+- Formatted messages need fewer repeat downloads. Opening YouTube and saving its sign-in now trigger less background mail processing.
 
 ## Features
 

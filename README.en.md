@@ -8,11 +8,11 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 
 ![Pidjmail in English with sample mail](pidjmail-modern-en.png)
 
-## New in 0.7.5
+## New in 0.7.7
 
-- A new message containing only your automatic signature no longer creates a draft. Selecting an unread message opens it in the reader and keeps it there after it is marked as read.
-- Inbox and Sent stay in view when you scroll. The collapsed sidebar shows folders and their counts. Hover over the message toolbar or focus it with the keyboard to reveal its actions.
-- Formatted messages need fewer repeat downloads. Opening YouTube and saving its sign-in now trigger less background mail processing.
+- Skipping through messages now sends fewer requests to the mail server. On a slow connection you can read the previously saved text while the formatted message loads. We updated the libraries that process HTML email.
+- Removing attachments from the editor frees memory. Messages with images and large PDF previews use less memory. Changing labels requires fewer full mailbox writes.
+- YouTube stays visible in a narrow pane and in the By date view. Under Settings → Appearance, choose All tools and enable the YouTube button. Subscriptions require a separate Google sign-in.
 
 ## Features
 
@@ -30,7 +30,7 @@ Download the `.exe` installer from the [latest release](https://github.com/AdamA
 
 The installer is unsigned, so Windows may show a warning. Automatic updates are not yet available.
 
-Back up the complete profile folder, its key and your selected mail folders. A normal uninstall keeps the profile.
+Before updating, back up your complete profile, including its key, browser data and all separate mail folders. Version 0.7.5 and earlier cannot read the new label change journal or the new cache for large attachments. To roll back, restore the backup you made before updating. A normal uninstall keeps the profile.
 
 ## Things to know
 

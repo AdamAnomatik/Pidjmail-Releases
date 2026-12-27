@@ -1,5 +1,19 @@
 # История изменений / Changelog
 
+## [0.7.7](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.7) · Память, почта и YouTube / Memory, mail and YouTube
+
+- При быстром просмотре почты Pidjmail пропускает лишние запросы к серверу. Если соединение медленное, можно читать ранее сохранённый текст письма. Обновлены библиотеки обработки HTML-писем.
+- После удаления вложений из редактора освобождается память. Снижен расход памяти при чтении писем с картинками и просмотре больших PDF. Для смены меток реже требуется перезаписывать весь архив.
+- YouTube остаётся видимым в узкой панели и в режиме «По датам». Кнопка включается в разделе «Настройки → Внешний вид» в режиме «Комбайн». Для подписок нужен отдельный вход Google.
+
+Перед обновлением сохраните полную резервную копию папки профиля вместе с ключом, данными браузера и всеми отдельными папками почты. Версия 0.7.5 и более ранние выпуски не читают новый журнал изменений меток и новый кэш крупных вложений. Для отката восстановите копию, сделанную до обновления. Обычное удаление программы сохраняет профиль.
+
+- Skipping through messages now sends fewer requests to the mail server. On a slow connection you can read the previously saved text while the formatted message loads. We updated the libraries that process HTML email.
+- Removing attachments from the editor frees memory. Messages with images and large PDF previews use less memory. Changing labels requires fewer full mailbox writes.
+- YouTube stays visible in a narrow pane and in the By date view. Under Settings → Appearance, choose All tools and enable the YouTube button. Subscriptions require a separate Google sign-in.
+
+Before updating, back up your complete profile, including its key, browser data and all separate mail folders. Version 0.7.5 and earlier cannot read the new label change journal or the new cache for large attachments. To roll back, restore the backup you made before updating. A normal uninstall keeps the profile.
+
 ## [0.7.5](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.5) · Чтение почты и YouTube / Mail reading and YouTube
 
 - Письмо с одной автоподписью больше не попадает в черновики. Непрочитанное письмо открывается в области чтения и остаётся на экране после прочтения.

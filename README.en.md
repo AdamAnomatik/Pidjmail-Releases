@@ -8,11 +8,14 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 
 ![Pidjmail in English with sample mail](pidjmail-modern-en.png)
 
-## New in 0.7.7
+## New in 0.7.8
 
-- Skipping through messages now sends fewer requests to the mail server. On a slow connection you can read the previously saved text while the formatted message loads. We updated the libraries that process HTML email.
-- Removing attachments from the editor frees memory. Messages with images and large PDF previews use less memory. Changing labels requires fewer full mailbox writes.
-- YouTube stays visible in a narrow pane and in the By date view. Under Settings → Appearance, choose All tools and enable the YouTube button. Subscriptions require a separate Google sign-in.
+- The hidden message list stays small when you read in a narrow window. Dark mode adjusts black text in incoming HTML mail.
+- After five seconds minimized, Pidjmail releases idle web panels, cached message previews and the idle bundled model server. Active media, downloads or unfinished input may keep a page loaded. Notifications from unloaded chats can be delayed.
+- **YouTube → Sign in to the site** opens Google sign-in in the panel. This is separate from the subscriptions API. Google may restrict embedded sign-in.
+- Under **Settings → Pidjmail AI**, enter an OpenRouter key and keep `openrouter/free` for free models, subject to provider limits.
+- **Find models on this PC** checks local Ollama, LM Studio and llama.cpp services and common GGUF folders. You can pick a file or folder. Discovery does not download models.
+- Undo send now counts down at the lower left. Cloud drive and Google Sheets connections have been removed. Excel attachment previews remain available.
 
 ## Features
 
@@ -20,7 +23,7 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 - Drafts, replies, forwarding, image signatures and scheduled sending.
 - PDF, image, spreadsheet and Word previews; individual downloads or one ZIP.
 - Calendar, contacts, task boards and two configurable workspace panes.
-- VK WorkSpace, Google Chat, Telegram, WhatsApp, MAX and cloud-drive panels.
+- VK WorkSpace, Google Chat, Telegram, WhatsApp and MAX panels.
 - Optional Pidjmail AI assistant, running locally or through a service you choose.
 - Russian and English interface, with light and dark themes.
 
@@ -35,8 +38,8 @@ Before updating, back up your complete profile, including its key, browser data 
 ## Things to know
 
 - Mail uses IMAP/SMTP with an app password; mail OAuth is not supported yet. Calendar and contacts are local.
-- Web chats, drives and YouTube depend on provider and network availability; sign-in or calls may require a browser. Task reminders require the app to remain running, including in the tray.
+- Web chats and YouTube depend on provider and network availability; sign-in or calls may require a browser. Task reminders require the app to remain running, including in the tray.
 - New outgoing attachments: up to 30 files and 100 MB per message; your mail server also sets its own limit. Signatures allow up to 10 images of 5 MB each, 20 MB combined. Large incoming files can still be downloaded separately.
-- The local assistant requires an initial download of about 2.3 GB and around 8 GB of memory. Cloud requests are billed separately and send data to your chosen service with your consent.
+- The optional Qwen download is about 2.3 GB and needs about 8 GB of RAM. You can instead connect a trusted local server or pick an existing GGUF file. Cloud requests send data to your chosen service and may incur charges.
 
-[Help and bug reports](SUPPORT.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [MCP setup, Russian](MCP.ru.md) · [Google Sheets setup, Russian](GOOGLE-SHEETS.ru.md)
+[Help and bug reports](SUPPORT.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [MCP setup, Russian](MCP.ru.md)

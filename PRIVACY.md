@@ -18,7 +18,9 @@ MCP выключен по умолчанию. При включении подк
 
 По умолчанию входящие вложения просматриваются в памяти. «Сохранить как…» записывает файл по выбранному пути. Включённое пользователем автоматическое сохранение записывает обычные, незашифрованные файлы в выбранную папку. Зашифрованный кэш для работы без интернета — отдельная настройка. Исходящие вложения входят в зашифрованную очередь/черновик.
 
-Помощник Pidjmail выключен по умолчанию. Локальная модель скачивается только по кнопке «Включить» (закреплённые файлы с проверкой SHA-256) и работает на компьютере без интернета: письма никуда не передаются. Облачный помощник (OpenRouter, OpenAI или Anthropic) отправляет запрос выбранному вами сервису по вашей команде; перед первым запросом с доступом к почте Pidjmail просит подтверждение. Оплата — по тарифу вашего аккаунта у провайдера; у Pidjmail нет своего сервера и своих ключей. OpenRouter подключается через вход в ваш аккаунт в браузере, пароль Pidjmail не получает. Встроенные веб-чаты сторонних сервисов удалены вместе с их сохранёнными cookies.
+Помощник выключен по умолчанию. «Найти модели на ПК» запрашивает названия моделей на 127.0.0.1 (порты 11434, 1234 и 8080) и проверяет заголовки GGUF в типовых папках. Путь выбранного файла или имя сервера и модели хранятся в зашифрованном профиле. Доверяйте только известным вам серверам и файлам. Локальный сервер получает содержимое запросов и доступные модели результаты работы с письмами. Настройки и сетевое поведение этого сервера контролирует его владелец. Поиск не загружает модель. Загрузка Qwen или движка llama.cpp выполняется только по отдельной команде.
+
+Свой ключ OpenRouter проверяется у OpenRouter и сохраняется в зашифрованном профиле. Можно также войти через браузер. Облачный помощник отправляет запрос выбранному сервису. Перед первым запросом с доступом к почте требуется подтверждение. Тарифы и лимиты определяет провайдер.
 
 Почта проверяется автоматически, в том числе через IMAP IDLE. Уведомления могут показывать тему письма или название задачи; текст и звук почты, календаря и досок настраиваются отдельно. Сворачивание сохраняет работу в трее, полный выход её прекращает. Подтверждения прочтения зависят от решения получателя. Внешние ссылки открываются по действию пользователя. Выпуски обслуживает GitHub.
 
@@ -42,7 +44,9 @@ After verification, choose a mail folder and whether to cache attachments offlin
 
 Incoming attachments are previewed in memory by default. Save As writes a file to the selected path. User-enabled automatic saving exports ordinary, unencrypted files to the chosen folder. Encrypted offline caching is a separate option. Outgoing attachments are included in encrypted drafts and queue.
 
-The Pidjmail assistant is off by default. The local model is downloaded only when you click Enable (pinned files verified by SHA-256) and runs offline on your computer: mail is not sent anywhere. The cloud assistant (OpenRouter, OpenAI or Anthropic) sends your request to the service you chose, on your action; before the first request with mail access Pidjmail asks for confirmation. You pay at your account's rates with the provider; Pidjmail has no server or keys of its own. OpenRouter connects through sign-in to your account in the browser; Pidjmail never sees the password. Embedded third-party web chats were removed together with their saved cookies.
+The assistant is off by default. Local discovery queries model names on 127.0.0.1 (ports 11434, 1234 and 8080) and checks GGUF headers in common folders. The selected file path or server and model names are stored in the encrypted profile. Only use trusted files and services. A local server receives prompts and any mail results shared with the model. Its operator controls how it handles data and network access. Downloads of Qwen or llama.cpp require a separate action.
+
+OpenRouter checks your API key before Pidjmail stores it in the encrypted profile. Browser sign-in is also available. Cloud requests go to your chosen service. Pidjmail asks for confirmation before the first cloud request with mail access. Provider pricing and limits apply.
 
 Mail updates automatically, including through IMAP IDLE. Notifications may show mail subjects or task titles. Mail, Calendar and Boards have separate text/sound settings. Minimize keeps the app running in the tray; Quit stops it. Read receipts depend on recipients. External links open on user action. GitHub hosts release downloads.
 
@@ -58,7 +62,9 @@ Chat loads official VK WorkSpace, Google Chat, Telegram, WhatsApp and MAX web ap
 
 In 0.2.9 chat pages have a narrow notification bridge only: permission, bounded text fields and click callbacks. They cannot access mail, MCP, files or keys. A page title may supply the local badge count; notification text can appear in the local notification history and Windows banners. Recipient suggestions use local contacts and cached sent mail.
 
-Google Sheets uses browser OAuth with your own Desktop app configuration. File metadata and spreadsheet contents are requested read-only from Google; tokens and client configuration stay in the encrypted local profile, outside the renderer. Sheet cells are viewed in memory. Disconnect removes local tokens and attempts Google revocation; if offline, revoke access from your Google account connections page. Encrypted backups may retain the previous connection. Mail history fetches older headers only as you browse; opened texts remain cached.
+С версии 0.7.8 Pidjmail не подключает облачные диски и Google Таблицы. Резервные копии могут содержать прежние данные подключений. При необходимости отзовите доступ в настройках аккаунта у провайдера.
+
+Cloud drives and Google Sheets connections were removed in 0.7.8. Backups can retain previous connection data. Revoke any existing permissions in the provider’s account settings. Mail history fetches older headers as you browse. Opened texts remain cached.
 
 Pidjmail desktop popups can show notification text outside the main window, including while the app is in the tray. Common appearance settings are local, with separate category text/sound permissions. These are application windows, not Windows notification-center banners; a standard Windows style is also available. Popup contents use bounded plain text in an isolated local window with no mail or file bridge. External chat services still need to emit notifications; appearance settings do not create a new server subscription.
 

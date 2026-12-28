@@ -1,5 +1,21 @@
 # История изменений / Changelog
 
+## [0.7.8](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.8) · Почта, память и помощник / Mail, memory and AI
+
+- При чтении в узком окне скрытый список писем больше не разворачивается целиком. В тёмной теме текст входящих HTML-писем с чёрным шрифтом остаётся читаемым.
+- После пяти секунд в свёрнутом состоянии Pidjmail освобождает неактивные веб-панели, кэш просмотра писем и простаивающий встроенный сервер модели. Воспроизведение, загрузки и незавершённый ввод могут удерживать страницу. Пока чат выгружен, его уведомления могут приходить с задержкой.
+- **YouTube → Войти на сайт** открывает форму Google в панели. Это отдельный вход от подключения подписок через API. Google может ограничить вход во встроенном окне.
+- В **Настройки → Pidjmail AI** можно вставить свой ключ OpenRouter и оставить `openrouter/free` для бесплатных моделей. Действуют лимиты провайдера.
+- **Найти модели на ПК** проверяет локальные серверы Ollama, LM Studio и llama.cpp и типовые папки с GGUF. Можно выбрать файл или папку самостоятельно. Поиск ничего не скачивает.
+- Обратный отсчёт отмены отправки виден слева внизу. Убраны подключения облачных дисков и Google Таблиц. Просмотр вложений Excel сохранён.
+
+- The hidden message list stays small when you read in a narrow window. Dark mode adjusts black text in incoming HTML mail.
+- After five seconds minimized, Pidjmail releases idle web panels, cached message previews and the idle bundled model server. Active media, downloads or unfinished input may keep a page loaded. Notifications from unloaded chats can be delayed.
+- **YouTube → Sign in to the site** opens Google sign-in in the panel. This is separate from the subscriptions API. Google may restrict embedded sign-in.
+- Under **Settings → Pidjmail AI**, enter an OpenRouter key and keep `openrouter/free` for free models, subject to provider limits.
+- **Find models on this PC** checks local Ollama, LM Studio and llama.cpp services and common GGUF folders. You can pick a file or folder. Discovery does not download models.
+- Undo send now counts down at the lower left. Cloud drive and Google Sheets connections have been removed. Excel attachment previews remain available.
+
 ## [0.7.7](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.7) · Память, почта и YouTube / Memory, mail and YouTube
 
 - При быстром просмотре почты Pidjmail пропускает лишние запросы к серверу. Если соединение медленное, можно читать ранее сохранённый текст письма. Обновлены библиотеки обработки HTML-писем.

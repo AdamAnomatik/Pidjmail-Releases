@@ -4,13 +4,13 @@
 
 - В открытом окне Pidjmail экономит память на повторяющихся адресах и фрагментах писем. Для больших ящиков список запрашивает подробности вложений при открытии письма.
 - Поиск по загруженной почте использует локальный индекс. Можно искать по тексту, номеру договора, имени файла и отправителю. При изменении запроса Pidjmail отменяет предыдущий поиск. Письма доступны для поиска и во время индексации.
-- Совпадения подсвечиваются в теме и тексте, в том числе в HTML-письмах. Нажмите **Ctrl+F**, чтобы открыть поиск. В пустом поле доступны шесть последних запросов за этот сеанс и кнопка **Очистить историю**.
+- Совпадения подсвечиваются в теме и тексте, в том числе в HTML-письмах. Нажмите **Ctrl+F**, чтобы открыть поиск. В пустом поле нажмите **↓** или значок часов, чтобы увидеть до шести последних запросов и кнопку **Очистить историю**.
 - В **Настройках → Память** можно выбрать экономичный режим, сбалансированный режим или максимальную скорость. По умолчанию выбран сбалансированный. Когда свободной памяти мало, приложение уменьшает кеши и раньше выгружает скрытые чаты. Уведомления выгруженных чатов могут задерживаться.
 - В том же разделе видны ход индексации, пик частной памяти и резкие скачки расхода по группам процессов. Данные остаются на компьютере.
 
 - The open window uses less memory for repeated addresses and message snippets. Large mailboxes load attachment details when you open a message.
 - Search uses a local index for downloaded mail. You can look up message text, invoice numbers, filenames and senders. Changing a query cancels the previous search. Messages remain searchable while indexing runs.
-- Matches are highlighted in subjects and message bodies, including HTML mail. Press **Ctrl+F** to search. An empty field shows up to six recent searches from this session and a **Clear history** button.
+- Matches are highlighted in subjects and message bodies, including HTML mail. Press **Ctrl+F** to search. With the field empty, press **↓** or click the clock to see up to six searches from this session and a **Clear history** button.
 - **Settings → Memory** offers Memory saver, Balanced and Maximum speed. Balanced is the default. When available memory runs low, Pidjmail shrinks caches and unloads hidden chats sooner. Notifications from unloaded chats may arrive later.
 - The same panel shows indexing progress, peak private memory and rapid growth by process group. These details stay on your computer.
 

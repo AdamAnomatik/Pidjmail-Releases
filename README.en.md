@@ -12,7 +12,7 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 
 - The open window uses less memory for repeated addresses and message snippets. Large mailboxes load attachment details when you open a message.
 - Search uses a local index for downloaded mail. You can look up message text, invoice numbers, filenames and senders. Changing a query cancels the previous search. Messages remain searchable while indexing runs.
-- Matches are highlighted in subjects and message bodies, including HTML mail. Press **Ctrl+F** to search. An empty field shows up to six recent searches from this session and a **Clear history** button.
+- Matches are highlighted in subjects and message bodies, including HTML mail. Press **Ctrl+F** to search. With the field empty, press **↓** or click the clock to see up to six searches from this session and a **Clear history** button.
 - **Settings → Memory** offers Memory saver, Balanced and Maximum speed. Balanced is the default. When available memory runs low, Pidjmail shrinks caches and unloads hidden chats sooner. Notifications from unloaded chats may arrive later.
 - The same panel shows indexing progress, peak private memory and rapid growth by process group. These details stay on your computer.
 

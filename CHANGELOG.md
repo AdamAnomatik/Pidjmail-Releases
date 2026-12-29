@@ -1,5 +1,21 @@
 # История изменений / Changelog
 
+## [0.7.10](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.10) · Глубокий сон и архив почты / Deep sleep and mail archive
+
+- Окно открывается, пока Pidjmail читает почтовый архив. Список запрашивает фрагменты длинных писем для видимых строк. Поиск, чтение, ответ и пересылка используют полный текст.
+- Длинные тексты из архива хранятся во временном зашифрованном файле. Если диск недоступен для такой записи, приложение использует сжатие в памяти. Формат почтового архива сохранён.
+- При возврате в Telegram и VK WorkSpace повторно используются небольшие кеши. Неактивные страницы освобождают память, если нет незавершённого ввода, загрузок или воспроизведения. Уведомления выгруженных чатов могут задерживаться.
+- В **Настройках → Память** появился глубокий сон, включённый по умолчанию. Через 30 секунд после сворачивания окно почты и чатов выгружается, если в нём нет незавершённой работы. Проверка входящих, очередь отправки и напоминания продолжают работать. При возврате восстанавливается выбранное письмо.
+- Просмотр больших PDF в Windows расходует меньше графической памяти при увеличении и повороте страниц.
+- В разделе **Память** видны последние замеры и отчёт о последнем сбое или прерванном сеансе. Отчёт остаётся на компьютере. В нём нет адресов, текста писем, переписок или ключей.
+
+- The window opens while Pidjmail reads the mailbox. Only visible rows request snippets of long messages. Reading, search, replies and forwarding still use the full text.
+- Long archived messages use temporary encrypted storage with a compressed memory fallback. The mailbox format is unchanged.
+- Telegram and VK WorkSpace reuse small caches when you return. Inactive pages can unload when there is no unfinished input, transfer or playback. Notifications from unloaded chats may arrive later.
+- **Deep sleep** is on by default in **Settings → Memory**. After 30 seconds minimized, an idle mail and chat window unloads. Inbox checks, scheduled sending and reminders continue. The selected message reopens when you return.
+- Zooming and rotating large PDFs uses less graphics memory on Windows.
+- **Memory** also shows recent samples and a local report for the latest failure or interrupted session. The report stays on the device and excludes addresses, messages, chats and keys.
+
 ## [0.7.9](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.9) · Память и чаты / Memory and chats
 
 - Обновлены светлая и тёмная темы, список писем, панель чтения и значок приложения в Windows. Шрифты Onest и Unbounded входят в установщик и работают без интернета.

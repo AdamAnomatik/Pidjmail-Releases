@@ -8,13 +8,14 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 
 ![Pidjmail in English with sample mail](pidjmail-modern-en.png)
 
-## New in 0.7.9
+## New in 0.7.10
 
-- Both themes, the message list, the reading pane and the Windows app icon have a new look. The installer includes Onest and Unbounded fonts for offline use.
-- Pidjmail compresses eligible message text in memory while the window is open and sends large lists to the window in batches. The archive on disk keeps its existing format. Full messages remain available for reading, search and replies.
-- With **Keep chats loaded** off, the previous chat unloads 12 seconds after a switch. Minimizing still uses a five-second delay. Sessions stay signed in. Playback, unfinished input, downloads and separate windows can keep a page active. Notifications from unloaded chats may be delayed.
-- Long draft lists and conversations with a single sender now render only rows near the viewport. Measuring one row no longer requires recalculating the entire list.
-- **Settings → Memory** shows individual processes and chats, private memory and compressed message sizes. Shared pages can be counted in several processes. The two totals should be read separately.
+- The window opens while Pidjmail reads the mailbox. Only visible rows request snippets of long messages. Reading, search, replies and forwarding still use the full text.
+- Long archived messages use temporary encrypted storage with a compressed memory fallback. The mailbox format is unchanged.
+- Telegram and VK WorkSpace reuse small caches when you return. Inactive pages can unload when there is no unfinished input, transfer or playback. Notifications from unloaded chats may arrive later.
+- **Deep sleep** is on by default in **Settings → Memory**. After 30 seconds minimized, an idle mail and chat window unloads. Inbox checks, scheduled sending and reminders continue. The selected message reopens when you return.
+- Zooming and rotating large PDFs uses less graphics memory on Windows.
+- **Memory** also shows recent samples and a local report for the latest failure or interrupted session. The report stays on the device and excludes addresses, messages, chats and keys.
 
 ## Features
 

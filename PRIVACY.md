@@ -30,6 +30,10 @@ MCP выключен по умолчанию. При включении подк
 
 Ограниченный локальный журнал renderer-health.jsonl в текущей папке профиля содержит только время и системные коды состояния интерфейса. В нём нет адресов, переписки, паролей и URL; автоматической отправки журнала нет.
 
+С версии 0.7.10 для длинных текстов из архива приложение создаёт временный зашифрованный файл. Его имя удаляется до записи данных, а место освобождается при закрытии процесса. При невозможности создать такой файл используется память. Краткие фрагменты писем запрашиваются при прокрутке.
+
+В папке профиля `runtime-active.json` содержит последние замеры текущего сеанса и удаляется при штатном выходе. После сбоя, зависания или прерванного сеанса в `last-failure.json` может сохраняться последний отчёт. В нём есть время, версия, код события, виды активных операций и до 60 замеров памяти. Эти локальные файлы не отправляются разработчику автоматически.
+
 В локальный файл `Pidjmail.log` записываются технические события работы приложения. С версии 0.7.9 запись `process-memory` содержит только время, версию, идентификатор сеанса, признак фонового режима, число процессов и суммарный расход памяти по категориям. В ней нет названий чатов, адресов и содержимого переписок. Журнал автоматически никуда не отправляется.
 
 Вкладка «Чат» загружает официальные веб-приложения VK WorkSpace, Google Chat, Telegram, WhatsApp и MAX в раздельных сессиях. Почта и нативные функции Pidjmail недоступны этим страницам. При подключении сервис получает обычные запросы браузера по своим условиям. Cookies и ограниченный localStorage хранятся в зашифрованном профиле; IndexedDB и остальное веб-хранилище остаются в памяти, поэтому возможен повторный вход. Микрофон/камера запрещены, уведомления включаются по выбору. Загрузка файла открывает Save As. Отключение очищает активную сессию и её запись в текущем профиле; серверные сообщения и обычные зашифрованные резервные копии сохраняются.
@@ -57,6 +61,10 @@ Normal uninstall preserves the profile and mail folders. Disconnecting a mailbox
 Never publish credentials, profiles or private mail in [issues](https://github.com/AdamAnomatik/Pidjmail-Releases/issues). See [SECURITY.md](SECURITY.md).
 
 A bounded local renderer-health.jsonl in the current profile folder records timestamps and interface status codes only, without addresses, mail content, credentials or URLs. It is not uploaded automatically.
+
+Since 0.7.10, Pidjmail uses an encrypted temporary file for long message bodies restored from the archive. Its name is removed before writing any data. The operating system releases the space when the process exits. If this file cannot be created, Pidjmail uses memory. The list requests short excerpts as you scroll.
+
+In the profile directory, `runtime-active.json` holds recent counters and is removed on normal exit. After a crash, freeze or interrupted session, `last-failure.json` can hold the latest report. It contains the time, version, event code, operation categories and up to 60 memory samples. Pidjmail does not automatically send these files to the developer.
 
 The local `Pidjmail.log` file records technical events. Starting with version 0.7.9, the `process-memory` entry contains a timestamp, version, session identifier, background status, process count and aggregate memory usage by category. It excludes chat names, addresses and message content. This log stays on the device unless you choose to share it.
 

@@ -8,14 +8,13 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 
 ![Pidjmail in English with sample mail](pidjmail-modern-en.png)
 
-## New in 0.7.8
+## New in 0.7.9
 
-- The hidden message list stays small when you read in a narrow window. Dark mode adjusts black text in incoming HTML mail.
-- After five seconds minimized, Pidjmail releases idle web panels, cached message previews and the idle bundled model server. Active media, downloads or unfinished input may keep a page loaded. Notifications from unloaded chats can be delayed.
-- **YouTube → Sign in to the site** opens Google sign-in in the panel. This is separate from the subscriptions API. Google may restrict embedded sign-in.
-- Under **Settings → Pidjmail AI**, enter an OpenRouter key and keep `openrouter/free` for free models, subject to provider limits.
-- **Find models on this PC** checks local Ollama, LM Studio and llama.cpp services and common GGUF folders. You can pick a file or folder. Discovery does not download models.
-- Undo send now counts down at the lower left. Cloud drive and Google Sheets connections have been removed. Excel attachment previews remain available.
+- Both themes, the message list, the reading pane and the Windows app icon have a new look. The installer includes Onest and Unbounded fonts for offline use.
+- Pidjmail compresses eligible message text in memory while the window is open and sends large lists to the window in batches. The archive on disk keeps its existing format. Full messages remain available for reading, search and replies.
+- With **Keep chats loaded** off, the previous chat unloads 12 seconds after a switch. Minimizing still uses a five-second delay. Sessions stay signed in. Playback, unfinished input, downloads and separate windows can keep a page active. Notifications from unloaded chats may be delayed.
+- Long draft lists and conversations with a single sender now render only rows near the viewport. Measuring one row no longer requires recalculating the entire list.
+- **Settings → Memory** shows individual processes and chats, private memory and compressed message sizes. Shared pages can be counted in several processes. The two totals should be read separately.
 
 ## Features
 

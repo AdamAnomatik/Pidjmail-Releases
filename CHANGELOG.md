@@ -1,5 +1,19 @@
 # История изменений / Changelog
 
+## [0.7.9](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.9) · Память и чаты / Memory and chats
+
+- Обновлены светлая и тёмная темы, список писем, панель чтения и значок приложения в Windows. Шрифты Onest и Unbounded входят в установщик и работают без интернета.
+- В открытом окне Pidjmail хранит подходящие тексты писем в сжатом виде и передаёт большие списки частями. Формат почтового архива на диске не изменился. Полный текст остаётся доступен для чтения, поиска и ответа.
+- Если «Держать чаты загруженными» выключено, после переключения прежний чат выгружается через 12 секунд. После сворачивания действует прежняя задержка в 5 секунд. Вход сохраняется. Воспроизведение, незавершённый ввод, загрузки и отдельные окна могут удерживать страницу. Уведомления выгруженного чата могут задерживаться.
+- Длинные списки черновиков и переписка с одним отправителем теперь показывают только строки рядом с видимой областью. Прокрутка больше не требует пересчитывать высоту всего списка при каждом уточнении размера строки.
+- В разделе **Настройки → Память** видны расходы отдельных процессов и чатов, частная память и объём сжатых текстов. Общие страницы памяти могут учитываться в нескольких процессах. Складывать два итоговых показателя не нужно.
+
+- Both themes, the message list, the reading pane and the Windows app icon have a new look. The installer includes Onest and Unbounded fonts for offline use.
+- Pidjmail compresses eligible message text in memory while the window is open and sends large lists to the window in batches. The archive on disk keeps its existing format. Full messages remain available for reading, search and replies.
+- With **Keep chats loaded** off, the previous chat unloads 12 seconds after a switch. Minimizing still uses a five-second delay. Sessions stay signed in. Playback, unfinished input, downloads and separate windows can keep a page active. Notifications from unloaded chats may be delayed.
+- Long draft lists and conversations with a single sender now render only rows near the viewport. Measuring one row no longer requires recalculating the entire list.
+- **Settings → Memory** shows individual processes and chats, private memory and compressed message sizes. Shared pages can be counted in several processes. The two totals should be read separately.
+
 ## [0.7.8](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.8) · Почта, память и помощник / Mail, memory and AI
 
 - При чтении в узком окне скрытый список писем больше не разворачивается целиком. В тёмной теме текст входящих HTML-писем с чёрным шрифтом остаётся читаемым.

@@ -1,5 +1,13 @@
 # Конфиденциальность / Privacy
 
+## Поиск писем в 0.7.11 / Mail search in 0.7.11
+
+Индекс загруженных писем создаётся заново при каждом запуске. Часть индекса может временно храниться на диске в зашифрованном виде. Файл освобождается при завершении процесса. Для писем без индекса сохраняется прямой поиск. История пополняется при нажатии Enter и открытии найденного письма. Она хранится только в памяти до выхода из программы или ручной очистки.
+
+The search index for downloaded messages is rebuilt on launch. Parts of it may use temporary encrypted storage on disk. The operating system releases this file when the process exits. Messages outside the index are searched directly. Pressing Enter or opening a result adds a query to the session history, kept only in memory until you clear it or quit the app.
+
+## Ключ профиля / Profile key
+
 Ключ в `encryption-key.json` уже защищён Windows DPAPI; это не открытый пароль или ключ AES. Резервная копия должна включать его и `Browser/Local State`. При недоступном ключе прежние enc сохраняются; новый профиль создаётся отдельно только по выбору пользователя.
 
 The key in `encryption-key.json` is already wrapped by Windows DPAPI, not a plaintext password or AES key. Include it and `Browser/Local State` in backups. Original encrypted files are preserved when a key is unavailable; a separate fresh profile requires the user's explicit choice.

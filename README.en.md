@@ -8,14 +8,13 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 
 ![Pidjmail in English with sample mail](pidjmail-modern-en.png)
 
-## New in 0.7.10
+## New in 0.7.11
 
-- The window opens while Pidjmail reads the mailbox. Only visible rows request snippets of long messages. Reading, search, replies and forwarding still use the full text.
-- Long archived messages use temporary encrypted storage with a compressed memory fallback. The mailbox format is unchanged.
-- Telegram and VK WorkSpace reuse small caches when you return. Inactive pages can unload when there is no unfinished input, transfer or playback. Notifications from unloaded chats may arrive later.
-- **Deep sleep** is on by default in **Settings → Memory**. After 30 seconds minimized, an idle mail and chat window unloads. Inbox checks, scheduled sending and reminders continue. The selected message reopens when you return.
-- Zooming and rotating large PDFs uses less graphics memory on Windows.
-- **Memory** also shows recent samples and a local report for the latest failure or interrupted session. The report stays on the device and excludes addresses, messages, chats and keys.
+- The open window uses less memory for repeated addresses and message snippets. Large mailboxes load attachment details when you open a message.
+- Search uses a local index for downloaded mail. You can look up message text, invoice numbers, filenames and senders. Changing a query cancels the previous search. Messages remain searchable while indexing runs.
+- Matches are highlighted in subjects and message bodies, including HTML mail. Press **Ctrl+F** to search. An empty field shows up to six recent searches from this session and a **Clear history** button.
+- **Settings → Memory** offers Memory saver, Balanced and Maximum speed. Balanced is the default. When available memory runs low, Pidjmail shrinks caches and unloads hidden chats sooner. Notifications from unloaded chats may arrive later.
+- The same panel shows indexing progress, peak private memory and rapid growth by process group. These details stay on your computer.
 
 ## Features
 

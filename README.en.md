@@ -12,6 +12,7 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 
 - Press **Ctrl+Shift+M** to see how much memory mail, Telegram, VK WorkSpace, YouTube, graphics and background processes use. The analyzer opens beside your work. Pick a point on the chart and click **Compare from here**.
 - Large inboxes fetch subjects and recipients as you scroll. Pidjmail releases cached attachments sooner after you close a message.
+- Repeated searches in large mailboxes use less memory. Pidjmail clears temporary result lists and reuses their storage, including after a cancelled search.
 - When the option to keep chats loaded is off, switching services unloads the previous chat sooner. The active chat, unsent drafts, downloads and media playback stay open. Notifications from unloaded chats may arrive later.
 - After deep sleep, the selected message and visible rows return first. The rest of the mailbox loads in the background. Select all becomes available when the full list is ready.
 - If Google declines a YouTube website sign-in after confirmation, you can reopen connected subscriptions in Pidjmail or sign in to the site in the browser. The browser session stays in the browser.

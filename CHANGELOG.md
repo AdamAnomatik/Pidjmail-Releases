@@ -4,12 +4,14 @@
 
 - Нажмите **Ctrl+Shift+M**, чтобы увидеть, сколько памяти занимают почта, Telegram, VK WorkSpace, YouTube, графика и фоновые процессы. Анализатор открывается рядом с рабочими панелями. Можно выбрать момент на графике и нажать **Сравнить отсюда**.
 - В больших ящиках список запрашивает темы и адресатов входящих писем по мере прокрутки. После закрытия письма Pidjmail раньше освобождает память, занятую вложениями.
+- Поиск по большим архивам расходует меньше памяти при серии запросов. Программа очищает временные списки и использует их снова, в том числе после отмены поиска.
 - Когда выключена настройка **Держать чаты загруженными**, после переключения сервисов Pidjmail быстрее выгружает скрытый чат. Активный чат, незавершённое сообщение, скачивание и воспроизведение защищены от выгрузки. Уведомления выгруженного чата могут задерживаться.
 - После глубокого сна сначала появляются выбранное письмо и видимые строки. Остальная почта подгружается в фоне. Выделить весь список можно после завершения загрузки.
 - Если Google отклоняет вход на сайт YouTube после подтверждения, из панели можно вернуться к подключённым подпискам или открыть вход в браузере. Вход на сайт в браузере действует только там.
 
 - Press **Ctrl+Shift+M** to see how much memory mail, Telegram, VK WorkSpace, YouTube, graphics and background processes use. The analyzer opens beside your work. Pick a point on the chart and click **Compare from here**.
 - Large inboxes fetch subjects and recipients as you scroll. Pidjmail releases cached attachments sooner after you close a message.
+- Repeated searches in large mailboxes use less memory. Pidjmail clears temporary result lists and reuses their storage, including after a cancelled search.
 - When the option to keep chats loaded is off, switching services unloads the previous chat sooner. The active chat, unsent drafts, downloads and media playback stay open. Notifications from unloaded chats may arrive later.
 - After deep sleep, the selected message and visible rows return first. The rest of the mailbox loads in the background. Select all becomes available when the full list is ready.
 - If Google declines a YouTube website sign-in after confirmation, you can reopen connected subscriptions in Pidjmail or sign in to the site in the browser. The browser session stays in the browser.

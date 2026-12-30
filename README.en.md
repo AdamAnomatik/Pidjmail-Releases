@@ -8,15 +8,15 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 
 ![Pidjmail in English with sample mail](pidjmail-modern-en.png)
 
-## New in 0.7.13
+## New in 0.7.14
 
-- **Read receipts in Sent.** Pidjmail hides recognized Mail.ru read reports from the inbox, search results, unread counts and notifications. When it can identify the original message and recipient, it shows a checkmark in Sent. The report stays on the mail server.
-- **Returning from the tray.** Pidjmail keeps your theme, selected message and scroll position. You can read the message while the rest of the mailbox loads.
-- **Large mailboxes.** Storing message text and repeating searches now take less memory. Label and rule changes update the affected rows. Less frequently used panels load when you open them.
-- **Chat memory.** Press **Ctrl+Shift+M** and expand the mail, Telegram or VK WorkSpace row. The **Live** view shows JavaScript data, page objects and the image cache. You can also compare CPU and disk activity.
-- **Bulk actions.** A delayed restore from Trash no longer clears your new selection. If one mailbox rejects a move, only the remaining messages stay selected for retry.
+- **Mail alongside chat.** In large inboxes, Pidjmail loads rows as you scroll. The selected message stays available even at the opposite end of the list. Counters cover the whole folder. Selecting a checkbox at the end of a very large folder now keeps the list in place.
+- **Telegram and VK WorkSpace.** The new option in **Settings → Memory** is on by default. It defers loading images and pauses muted autoplay clips. Click a clip to play it.
+- **Switching chats.** If a hidden chat finishes unloading after you reopen it, Pidjmail restores the page. Previously the panel could stay blank.
+- **Returning from the tray.** Pidjmail prepares an empty window during deep sleep. Mail appears first while chat reconnects separately. In economy mode the window loads when you reopen the app.
+- **Memory analyzer.** Press **Ctrl+Shift+M** to see how long it took to restore the window and compare the number of loaded rows with the size of your archive. When memory crosses the chosen threshold, check which group grew the most and how much memory was in use at the next reading.
 
-[Release notes and checksum](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.13) · [What stays on your computer](PRIVACY.md)
+[Release notes and checksum](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.14) · [What stays on your computer](PRIVACY.md)
 
 ## Features
 

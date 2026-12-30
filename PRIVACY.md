@@ -1,5 +1,11 @@
 # Конфиденциальность / Privacy
 
+## Память и возврат из трея в 0.7.14 / Memory and tray restore in 0.7.14
+
+В режиме быстрого возврата пустое окно заранее загружает файлы интерфейса с компьютера. Оно получает почту после открытия. Настройка экономии для Telegram и VK WorkSpace меняет поведение изображений и автоматических роликов внутри открытого чата. Сведения о содержимом переписки в отчёт о памяти не попадают.
+
+For a faster restore, an empty window preloads local interface files. It receives mail when you reopen the window. The Telegram and VK WorkSpace memory setting changes image loading and autoplay behavior inside the chat. Memory reports omit conversation content.
+
 ## Подтверждения и диагностика в 0.7.13 / Receipts and diagnostics in 0.7.13
 
 Pidjmail распознаёт служебные подтверждения Mail.ru на этом компьютере. Скрытие отчёта в Pidjmail сохраняет оригинал на почтовом сервере. Получатели могут отказаться от подтверждения. Запросы для новых писем можно отключить в разделе **Настройки → Письма**.

@@ -1,5 +1,19 @@
 # История изменений / Changelog
 
+## [0.7.14](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.14) · Память почты и чатов, возврат из трея / Mail and chat memory, tray restore
+
+- **Почта рядом с чатом.** В больших «Входящих» окно получает строки по мере прокрутки. Открытое письмо остаётся доступным, даже если прокрутить список до самого конца. Счётчики относятся ко всей папке. В очень больших папках исправлен скачок списка при нажатии на флажок в конце.
+- **Telegram и VK WorkSpace.** В разделе **Настройки → Память** можно управлять экономией медиа. Она включена по умолчанию. Изображения загружаются по мере прокрутки, беззвучные автоматические ролики можно запустить нажатием.
+- **Переключение чатов.** Если выгрузка скрытого чата завершилась с опозданием, повторно открытая панель возвращает страницу сервиса. Раньше она могла остаться пустой.
+- **Возврат из трея.** После глубокого сна Pidjmail заранее подготавливает пустое окно. При возврате первой появляется почта, чат подключается отдельно. В режиме экономии окно загружается при открытии.
+- **Анализатор памяти.** Нажмите **Ctrl+Shift+M**, чтобы посмотреть время возврата из трея и сравнить число писем в архиве с числом строк в окне. При превышении заданного порога видно, где сильнее вырос расход и сколько памяти осталось занято при повторном замере.
+
+- **Mail alongside chat.** In large inboxes, Pidjmail loads rows as you scroll. The selected message stays available even at the opposite end of the list. Counters cover the whole folder. Selecting a checkbox at the end of a very large folder now keeps the list in place.
+- **Telegram and VK WorkSpace.** The new option in **Settings → Memory** is on by default. It defers loading images and pauses muted autoplay clips. Click a clip to play it.
+- **Switching chats.** If a hidden chat finishes unloading after you reopen it, Pidjmail restores the page. Previously the panel could stay blank.
+- **Returning from the tray.** Pidjmail prepares an empty window during deep sleep. Mail appears first while chat reconnects separately. In economy mode the window loads when you reopen the app.
+- **Memory analyzer.** Press **Ctrl+Shift+M** to see how long it took to restore the window and compare the number of loaded rows with the size of your archive. When memory crosses the chosen threshold, check which group grew the most and how much memory was in use at the next reading.
+
 ## [0.7.13](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.13) · Почта после сворачивания и галочки прочтения / Tray restore and read receipts
 
 - **Галочки в «Отправленных».** Pidjmail скрывает распознанные отчёты Mail.ru о прочтении во входящих, поиске, счётчиках и уведомлениях. Если письмо и адресат определены однозначно, у отправленного письма появляется галочка. Оригинал подтверждения остаётся на сервере.

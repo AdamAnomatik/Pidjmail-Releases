@@ -1,5 +1,11 @@
 # Конфиденциальность / Privacy
 
+## Анализатор памяти в 0.7.12 / Memory analyzer in 0.7.12
+
+График последних 30 минут и разбивка по процессам Pidjmail отображаются локально. Порог отчёта по умолчанию составляет 1 536 МиБ. При превышении порога в открытом окне Pidjmail сохраняет в папке профиля один файл `memory-limit.json` со временем и объёмами памяти по группам. В отчёте и скопированной сводке чаты объединены. Адреса, тексты писем и чатов, названия сайтов, пути и номера процессов туда не входят. Для отключения записи задайте порог 0. Существующий файл можно удалить вручную. Журналы, открытые в анализаторе, читаются на этом ПК. Отчёт и журналы никуда не отправляются автоматически.
+
+The last 30 minutes of measurements and the breakdown of Pidjmail processes are displayed locally. The default report threshold is 1,536 MiB. If the active window exceeds the threshold, one `memory-limit.json` file in the profile folder records time and memory use by group. The report and copied summary combine all chats and omit addresses, mail and chat content, website names, paths and process IDs. Set the threshold to 0 to stop recording. You can delete the existing file manually. The analyzer reads imported logs locally. Reports and logs are never sent automatically.
+
 ## Поиск писем в 0.7.11 / Mail search in 0.7.11
 
 Индекс загруженных писем создаётся заново при каждом запуске. Часть индекса может временно храниться на диске в зашифрованном виде. Файл освобождается при завершении процесса. Для писем без индекса сохраняется прямой поиск. История пополняется при нажатии Enter и открытии найденного письма. Она хранится только в памяти до выхода из программы или ручной очистки.

@@ -8,13 +8,15 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 
 ![Pidjmail in English with sample mail](pidjmail-modern-en.png)
 
-## New in 0.7.11
+## New in 0.7.12
 
-- The open window uses less memory for repeated addresses and message snippets. Large mailboxes load attachment details when you open a message.
-- Search uses a local index for downloaded mail. You can look up message text, invoice numbers, filenames and senders. Changing a query cancels the previous search. Messages remain searchable while indexing runs.
-- Matches are highlighted in subjects and message bodies, including HTML mail. Press **Ctrl+F** to search. With the field empty, press **↓** or click the clock to see up to six searches from this session and a **Clear history** button.
-- **Settings → Memory** offers Memory saver, Balanced and Maximum speed. Balanced is the default. When available memory runs low, Pidjmail shrinks caches and unloads hidden chats sooner. Notifications from unloaded chats may arrive later.
-- The same panel shows indexing progress, peak private memory and rapid growth by process group. These details stay on your computer.
+- Press **Ctrl+Shift+M** to see how much memory mail, Telegram, VK WorkSpace, YouTube, graphics and background processes use. The analyzer opens beside your work. Pick a point on the chart and click **Compare from here**.
+- Large inboxes fetch subjects and recipients as you scroll. Pidjmail releases cached attachments sooner after you close a message.
+- When the option to keep chats loaded is off, switching services unloads the previous chat sooner. The active chat, unsent drafts, downloads and media playback stay open. Notifications from unloaded chats may arrive later.
+- After deep sleep, the selected message and visible rows return first. The rest of the mailbox loads in the background. Select all becomes available when the full list is ready.
+- If Google declines a YouTube website sign-in after confirmation, you can reopen connected subscriptions in Pidjmail or sign in to the site in the browser. The browser session stays in the browser.
+
+To diagnose memory growth, open mail, choose **Private RAM** and click **Compare from here**. Open a chat and compare readings a minute later. **Copy summary** prepares an anonymous breakdown. [What stays on your computer](PRIVACY.md).
 
 ## Features
 

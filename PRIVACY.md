@@ -1,5 +1,15 @@
 # Конфиденциальность / Privacy
 
+## Подтверждения и диагностика в 0.7.13 / Receipts and diagnostics in 0.7.13
+
+Pidjmail распознаёт служебные подтверждения Mail.ru на этом компьютере. Скрытие отчёта в Pidjmail сохраняет оригинал на почтовом сервере. Получатели могут отказаться от подтверждения. Запросы для новых писем можно отключить в разделе **Настройки → Письма**.
+
+Подробные объёмы памяти JavaScript, объектов страницы и кеша запрашиваются локально, когда открыт анализатор. Эти показатели доступны в текущем замере и не записываются в историю. Для их получения содержимое писем и чатов не требуется.
+
+Pidjmail identifies Mail.ru read reports on this computer. Hiding a report in Pidjmail leaves the original on the mail server. Recipients can decline a receipt. To stop requesting receipts for new messages, turn off **Request read receipts** in Settings.
+
+Detailed memory counts for JavaScript, page objects and caches are requested locally while the analyzer is open. They appear in the live view and are omitted from history. Measuring them requires no mail or chat content.
+
 ## Анализатор памяти в 0.7.12 / Memory analyzer in 0.7.12
 
 График последних 30 минут и разбивка по процессам Pidjmail отображаются локально. Порог отчёта по умолчанию составляет 1 536 МиБ. При превышении порога в открытом окне Pidjmail сохраняет в папке профиля один файл `memory-limit.json` со временем и объёмами памяти по группам. В отчёте и скопированной сводке чаты объединены. Адреса, тексты писем и чатов, названия сайтов, пути и номера процессов туда не входят. Для отключения записи задайте порог 0. Существующий файл можно удалить вручную. Журналы, открытые в анализаторе, читаются на этом ПК. Отчёт и журналы никуда не отправляются автоматически.

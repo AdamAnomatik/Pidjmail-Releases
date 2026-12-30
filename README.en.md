@@ -8,16 +8,15 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 
 ![Pidjmail in English with sample mail](pidjmail-modern-en.png)
 
-## New in 0.7.12
+## New in 0.7.13
 
-- Press **Ctrl+Shift+M** to see how much memory mail, Telegram, VK WorkSpace, YouTube, graphics and background processes use. The analyzer opens beside your work. Pick a point on the chart and click **Compare from here**.
-- Large inboxes fetch subjects and recipients as you scroll. Pidjmail releases cached attachments sooner after you close a message.
-- Repeated searches in large mailboxes use less memory. Pidjmail clears temporary result lists and reuses their storage, including after a cancelled search.
-- When the option to keep chats loaded is off, switching services unloads the previous chat sooner. The active chat, unsent drafts, downloads and media playback stay open. Notifications from unloaded chats may arrive later.
-- After deep sleep, the selected message and visible rows return first. The rest of the mailbox loads in the background. Select all becomes available when the full list is ready.
-- If Google declines a YouTube website sign-in after confirmation, you can reopen connected subscriptions in Pidjmail or sign in to the site in the browser. The browser session stays in the browser.
+- **Read receipts in Sent.** Pidjmail hides recognized Mail.ru read reports from the inbox, search results, unread counts and notifications. When it can identify the original message and recipient, it shows a checkmark in Sent. The report stays on the mail server.
+- **Returning from the tray.** Pidjmail keeps your theme, selected message and scroll position. You can read the message while the rest of the mailbox loads.
+- **Large mailboxes.** Storing message text and repeating searches now take less memory. Label and rule changes update the affected rows. Less frequently used panels load when you open them.
+- **Chat memory.** Press **Ctrl+Shift+M** and expand the mail, Telegram or VK WorkSpace row. The **Live** view shows JavaScript data, page objects and the image cache. You can also compare CPU and disk activity.
+- **Bulk actions.** A delayed restore from Trash no longer clears your new selection. If one mailbox rejects a move, only the remaining messages stay selected for retry.
 
-To diagnose memory growth, open mail, choose **Private RAM** and click **Compare from here**. Open a chat and compare readings a minute later. **Copy summary** prepares an anonymous breakdown. [What stays on your computer](PRIVACY.md).
+[Release notes and checksum](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.13) · [What stays on your computer](PRIVACY.md)
 
 ## Features
 

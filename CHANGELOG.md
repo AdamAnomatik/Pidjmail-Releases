@@ -1,5 +1,19 @@
 # История изменений / Changelog
 
+## [0.7.13](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.13) · Почта после сворачивания и галочки прочтения / Tray restore and read receipts
+
+- **Галочки в «Отправленных».** Pidjmail скрывает распознанные отчёты Mail.ru о прочтении во входящих, поиске, счётчиках и уведомлениях. Если письмо и адресат определены однозначно, у отправленного письма появляется галочка. Оригинал подтверждения остаётся на сервере.
+- **Возврат из трея.** Сохраняются тема оформления, выбранное письмо и позиция в списке. Письмо можно читать, пока загружается остальной архив.
+- **Большие ящики.** Хранение текстов и повторный поиск требуют меньше памяти. При изменении меток и применении правил программа обновляет затронутые строки. Редко используемые панели загружаются при открытии.
+- **Память чатов.** Нажмите **Ctrl+Shift+M** и раскройте строку почты, Telegram или VK WorkSpace. В режиме **Сейчас** видны данные JavaScript, объекты страницы и кеш изображений. Можно сравнить нагрузку на процессор и диск.
+- **Групповые действия.** Поздний ответ о восстановлении из корзины больше не снимает галочки с новой группы писем. Если один ящик отклонил перемещение, для повтора остаются выделенными только необработанные письма.
+
+- **Read receipts in Sent.** Pidjmail hides recognized Mail.ru read reports from the inbox, search results, unread counts and notifications. When it can identify the original message and recipient, it shows a checkmark in Sent. The report stays on the mail server.
+- **Returning from the tray.** Pidjmail keeps your theme, selected message and scroll position. You can read the message while the rest of the mailbox loads.
+- **Large mailboxes.** Storing message text and repeating searches now take less memory. Label and rule changes update the affected rows. Less frequently used panels load when you open them.
+- **Chat memory.** Press **Ctrl+Shift+M** and expand the mail, Telegram or VK WorkSpace row. The **Live** view shows JavaScript data, page objects and the image cache. You can also compare CPU and disk activity.
+- **Bulk actions.** A delayed restore from Trash no longer clears your new selection. If one mailbox rejects a move, only the remaining messages stay selected for retry.
+
 ## [0.7.12](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.12) · Анализатор памяти и возврат из трея / Memory analyzer and tray restore
 
 - Нажмите **Ctrl+Shift+M**, чтобы увидеть, сколько памяти занимают почта, Telegram, VK WorkSpace, YouTube, графика и фоновые процессы. Анализатор открывается рядом с рабочими панелями. Можно выбрать момент на графике и нажать **Сравнить отсюда**.

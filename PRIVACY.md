@@ -1,5 +1,19 @@
 # Конфиденциальность / Privacy
 
+## Обновления и локальные файлы в 0.7.15 / Updates and local files in 0.7.15
+
+Проверка обновлений обращается к публичному репозиторию Pidjmail-Releases на GitHub по вашему запросу. Вы сами выбираете папку для резервной копии и подтверждаете установку. Для доступа к копии потребуется та же учётная запись Windows. Храните её в защищённом месте. Сеансы сайтов в неё не входят.
+
+Напоминания об ответах хранятся локально. Сравнение вложений может потребовать их загрузки с почтового сервера. Для перетаскивания Pidjmail по подтверждению создаёт обычный файл во временной папке и удаляет его через 15 минут или при нормальном выходе. После сбоя или блокировки файла системой копия может остаться на диске. Проверяйте получателя в чате.
+
+В локальном отчёте о скачке памяти можно отдельно разрешить названия Telegram и VK WorkSpace. Содержимое сообщений и адреса в этот отчёт не включаются.
+
+The update checker contacts the public Pidjmail-Releases repository on GitHub on request. You select the backup folder and confirm installation. Keep your backup secure. It requires the same Windows account and excludes website sessions.
+
+Reply reminders stay local. Comparing files may download attachments from the mail server. When you confirm preparation for dragging, Pidjmail writes a regular temporary file for up to 15 minutes or until normal exit. A crash or a file lock may leave a copy on disk. Check the recipient in the chat.
+
+You may allow local memory spike reports to name Telegram and VK WorkSpace separately. The reports exclude addresses and message contents.
+
 ## Память и возврат из трея в 0.7.14 / Memory and tray restore in 0.7.14
 
 В режиме быстрого возврата пустое окно заранее загружает файлы интерфейса с компьютера. Оно получает почту после открытия. Настройка экономии для Telegram и VK WorkSpace меняет поведение изображений и автоматических роликов внутри открытого чата. Сведения о содержимом переписки в отчёт о памяти не попадают.

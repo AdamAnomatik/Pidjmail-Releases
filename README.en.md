@@ -8,15 +8,16 @@ Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **
 
 ![Pidjmail in English with sample mail](pidjmail-modern-en.png)
 
-## New in 0.7.14
+## New in 0.7.15
 
-- **Mail alongside chat.** In large inboxes, Pidjmail loads rows as you scroll. The selected message stays available even at the opposite end of the list. Counters cover the whole folder. Selecting a checkbox at the end of a very large folder now keeps the list in place.
-- **Telegram and VK WorkSpace.** The new option in **Settings → Memory** is on by default. It defers loading images and pauses muted autoplay clips. Click a clip to play it.
-- **Switching chats.** If a hidden chat finishes unloading after you reopen it, Pidjmail restores the page. Previously the panel could stay blank.
-- **Returning from the tray.** Pidjmail prepares an empty window during deep sleep. Mail appears first while chat reconnects separately. In economy mode the window loads when you reopen the app.
-- **Memory analyzer.** Press **Ctrl+Shift+M** to see how long it took to restore the window and compare the number of loaded rows with the size of your archive. When memory crosses the chosen threshold, check which group grew the most and how much memory was in use at the next reading.
+- In large mailboxes, filters, grouping by sender and replies now use a window of rows near the open message. Sent and Archive also load as you scroll.
+- Turn on **Lightweight chats** under **Settings → Memory** for Telegram and VK WorkSpace. Large photos with fixed dimensions can be unloaded far from the viewport. Scrolling back may download them again.
+- Press **Ctrl+Shift+M** to see memory by process. Enable automatic cache cleanup at the threshold and optionally list Telegram and VK WorkSpace separately in local spike reports.
+- Press **Ctrl+K** for commands, mail and attachment search, contacts, new tasks and update checks. Before installation Pidjmail verifies the SHA-256 digest from GitHub and makes a backup. You can return to the previous release.
+- The attachment center has filters, version history by filename, content comparison and ZIP export. Prepare a file for dragging from a message into a chat, then confirm sending in the chat.
+- Set a private reply deadline when composing. Pidjmail also checks for missing attachments, blank subjects, potential duplicates and unfamiliar external addresses on mixed recipient lists.
 
-[Release notes and checksum](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.14) · [What stays on your computer](PRIVACY.md)
+[Release notes and checksum](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.15) · [What stays on your computer](PRIVACY.md)
 
 ## Features
 

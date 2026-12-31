@@ -1,5 +1,21 @@
 # История изменений / Changelog
 
+## [0.7.15](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.15) · Почта и чаты, вложения, быстрые команды / Mail and chats, attachments, quick commands
+
+- Фильтры, группировка по отправителю и ответы на письма в большом ящике работают с частью списка вокруг открытого письма. «Отправленные» и архив также загружаются по мере прокрутки.
+- В **Настройки → Память** добавлен режим «Облегчённые чаты» для Telegram и VK WorkSpace. Он выгружает крупные фотографии с заданными размерами, когда они далеко за пределами экрана. При прокрутке они могут загрузиться повторно.
+- **Ctrl+Shift+M** показывает расход по процессам. Можно включить автоочистку кеша при превышении порога и отдельно сохранять данные Telegram и VK WorkSpace в локальном отчёте о скачке.
+- **Ctrl+K** открывает команды, поиск писем и вложений, контакты, создание задачи и проверку обновлений. Перед установкой Pidjmail проверяет SHA-256 по данным GitHub и делает резервную копию. Поддерживается возврат к предыдущему выпуску.
+- В «Центре вложений» доступны фильтры, история версий по имени, сравнение содержимого и сохранение в ZIP. Файл из письма можно подготовить для переноса в чат. Отправку нужно подтвердить в самом чате.
+- Отметьте «Жду ответа» и выберите срок. Напоминание остаётся у вас. Перед отправкой Pidjmail предупреждает о пропущенном вложении, пустой теме, возможном повторе и новых внешних адресатах в смешанной рассылке.
+
+- In large mailboxes, filters, grouping by sender and replies now use a window of rows near the open message. Sent and Archive also load as you scroll.
+- Turn on **Lightweight chats** under **Settings → Memory** for Telegram and VK WorkSpace. Large photos with fixed dimensions can be unloaded far from the viewport. Scrolling back may download them again.
+- Press **Ctrl+Shift+M** to see memory by process. Enable automatic cache cleanup at the threshold and optionally list Telegram and VK WorkSpace separately in local spike reports.
+- Press **Ctrl+K** for commands, mail and attachment search, contacts, new tasks and update checks. Before installation Pidjmail verifies the SHA-256 digest from GitHub and makes a backup. You can return to the previous release.
+- The attachment center has filters, version history by filename, content comparison and ZIP export. Prepare a file for dragging from a message into a chat, then confirm sending in the chat.
+- Set a private reply deadline when composing. Pidjmail also checks for missing attachments, blank subjects, potential duplicates and unfamiliar external addresses on mixed recipient lists.
+
 ## [0.7.14](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.14) · Память почты и чатов, возврат из трея / Mail and chat memory, tray restore
 
 - **Почта рядом с чатом.** В больших «Входящих» окно получает строки по мере прокрутки. Открытое письмо остаётся доступным, даже если прокрутить список до самого конца. Счётчики относятся ко всей папке. В очень больших папках исправлен скачок списка при нажатии на флажок в конце.

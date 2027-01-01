@@ -1,47 +1,60 @@
 # Pidjmail
 
-[English](README.en.md) · Русский
+[![Latest Release](https://img.shields.io/github/v/release/AdamAnomatik/Pidjmail-Releases?label=Latest%20Release)](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/AdamAnomatik/Pidjmail-Releases/total?label=Downloads)](https://github.com/AdamAnomatik/Pidjmail-Releases/releases)
+[![Windows](https://img.shields.io/badge/Platform-Windows-0078D4)](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/latest)
 
-Почта, календарь, контакты, задачи и рабочие чаты в одном приложении для Windows. Разработчик — **EmDiSoftware**.
+**English** · [Русский](README.ru.md)
 
-[Скачать последнюю версию для Windows x64](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/latest) · [Все изменения на русском и английском](CHANGELOG.md)
+<p align="center">
+  <img src="pidjmail-preview-en.png" alt="Pidjmail — email, calendar, tasks, and chats in one Windows app" width="100%">
+</p>
 
-![Pidjmail с учебными письмами](pidjmail-modern.png)
+Pidjmail brings your email, calendar, contacts, task boards, and everyday work chats together in one fast Windows app — so you do not have to jump between dozens of browser tabs all day.
 
-## Новое в 0.7.15
+## Features
 
-- Фильтры, группировка по отправителю и ответы на письма в большом ящике работают с частью списка вокруг открытого письма. «Отправленные» и архив также загружаются по мере прокрутки.
-- В **Настройки → Память** добавлен режим «Облегчённые чаты» для Telegram и VK WorkSpace. Он выгружает крупные фотографии с заданными размерами, когда они далеко за пределами экрана. При прокрутке они могут загрузиться повторно.
-- **Ctrl+Shift+M** показывает расход по процессам. Можно включить автоочистку кеша при превышении порога и отдельно сохранять данные Telegram и VK WorkSpace в локальном отчёте о скачке.
-- **Ctrl+K** открывает команды, поиск писем и вложений, контакты, создание задачи и проверку обновлений. Перед установкой Pidjmail проверяет SHA-256 по данным GitHub и делает резервную копию. Поддерживается возврат к предыдущему выпуску.
-- В «Центре вложений» доступны фильтры, история версий по имени, сравнение содержимого и сохранение в ZIP. Файл из письма можно подготовить для переноса в чат. Отправку нужно подтвердить в самом чате.
-- Отметьте «Жду ответа» и выберите срок. Напоминание остаётся у вас. Перед отправкой Pidjmail предупреждает о пропущенном вложении, пустой теме, возможном повторе и новых внешних адресатах в смешанной рассылке.
+- Connect several email accounts at once with a unified inbox, folders, instant search, drafts, signatures, and scheduled sending.
+- Built-in viewer for PDF files, images, spreadsheets, and Word documents — plus a handy Attachment Center to find or save files together.
+- Smart reminders: mark an email as “Waiting for reply” and get gentle warnings before sending if you forgot an attachment or a subject line.
+- Calendar, contacts, and task boards right alongside your mail.
+- Open Telegram, WhatsApp, VK WorkSpace, Google Chat, and MAX in clean side panels — with a lightweight memory-saving mode for heavy chats.
+- Press `Ctrl+K` anytime to search emails and attachments, jump to contacts, create a task, or check for updates.
+- Optional AI helper that can run privately on your computer or through a service you choose.
+- Light and dark themes, English and Russian interface, with all your local data staying on your PC.
 
-[Описание выпуска и контрольная сумма](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.15) · [Что остаётся на компьютере](PRIVACY.md)
+## Download
 
-## Возможности
+The latest version is available in Releases.
 
-- Несколько почтовых ящиков IMAP/SMTP, общий список, папки, поиск и подтверждения прочтения.
-- Черновики, ответы, пересылка, подписи с изображениями и отложенная отправка.
-- Просмотр PDF, изображений, таблиц и Word; скачивание файлов по отдельности или одним ZIP.
-- Календарь, контакты, доски задач; две настраиваемые рабочие панели.
-- VK WorkSpace, Google Chat, Telegram, WhatsApp и MAX в отдельных панелях.
-- Необязательный помощник Pidjmail AI: локально или через выбранный вами сервис.
-- Русский и английский интерфейс, светлая и тёмная темы.
+➡️ [Download the latest Pidjmail version](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/latest)
 
-## Установка и обновление
+[View all versions](https://github.com/AdamAnomatik/Pidjmail-Releases/releases) · [App website](https://adamanomatik.github.io/pidjmail/)
 
-Скачайте установщик `.exe` из [последнего выпуска](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/latest). Перед обновлением полностью выйдите из Pidjmail через меню значка в трее и установите программу в прежнюю папку. Отключать почтовый ящик не требуется.
+### What to download
 
-Установщик не имеет цифровой подписи: Windows может показать предупреждение. Автоматического обновления пока нет.
+- `Pidjmail-Setup-x.y.z-x64.exe` — application installer.
+- `Pidjmail-Setup-x.y.z-x64.exe.sha256` — optional verification file for the installer.
 
-Перед обновлением сохраните полную резервную копию папки профиля вместе с ключом, данными браузера и всеми отдельными папками почты. Версия 0.7.5 и более ранние выпуски не читают новый журнал изменений меток и новый кэш крупных вложений. Для отката восстановите копию, сделанную до обновления. Обычное удаление программы сохраняет профиль.
+## System requirements
 
-## Что учитывать
+- Windows 10 or Windows 11 (64-bit).
+- Everything needed is already included — nothing extra to download or install.
 
-- Почта подключается по IMAP/SMTP с паролем приложения; почтовый OAuth пока не поддерживается. Календарь и контакты локальные.
-- Веб-чаты и YouTube зависят от доступности сети и правил сервиса: иногда вход или звонки нужно открыть в браузере. Напоминания работают, пока приложение запущено, включая трей.
-- Для новых исходящих вложений: до 30 файлов и 100 МБ на письмо; итоговый размер также ограничивает ваш почтовый сервер. В подписи — до 10 изображений по 5 МБ, не более 20 МБ вместе. Скачивание больших входящих файлов доступно отдельно.
-- Для отдельной установки Qwen потребуется загрузить около 2,3 ГБ. Для её работы нужно примерно 8 ГБ ОЗУ. Можно подключить доверенный локальный сервер или выбрать файл GGUF. Облачные запросы передаются выбранному сервису и могут быть платными.
+## Installation
 
-[Помощь и сообщения об ошибках](SUPPORT.md) · [Конфиденциальность](PRIVACY.md) · [Безопасность](SECURITY.md) · [Подключение MCP](MCP.ru.md)
+1. Download the latest `Pidjmail-Setup-x.y.z-x64.exe` file.
+2. Run the installer and follow a few quick steps.
+3. Open Pidjmail from the Start menu and add your email account.
+
+Before updating, simply close Pidjmail from the system tray and run the new installer — your accounts, messages, and settings stay intact.
+
+## Feedback
+
+Found a problem or have an idea?
+
+➡️ [Create an issue](https://github.com/AdamAnomatik/Pidjmail-Releases/issues/new) · [Changelog](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Support](SUPPORT.md)
+
+![Language](https://img.shields.io/badge/Language-C%23-512BD4?logo=csharp&logoColor=white)
+![Framework](https://img.shields.io/badge/Framework-.NET-512BD4?logo=dotnet&logoColor=white)
+![UI](https://img.shields.io/badge/UI-WPF-0078D4)

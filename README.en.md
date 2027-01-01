@@ -1,47 +1,60 @@
 # Pidjmail
 
-English · [Русский](README.ru.md)
+[![Latest Release](https://img.shields.io/github/v/release/AdamAnomatik/Pidjmail-Releases?label=Latest%20Release)](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/AdamAnomatik/Pidjmail-Releases/total?label=Downloads)](https://github.com/AdamAnomatik/Pidjmail-Releases/releases)
+[![Windows](https://img.shields.io/badge/Platform-Windows-0078D4)](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/latest)
 
-Mail, calendar, contacts, tasks and work chats in one Windows app. Created by **EmDiSoftware**.
+**English** · [Русский](README.ru.md)
 
-[Download the latest Windows x64 version](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/latest) · [Full bilingual changelog](CHANGELOG.md)
+<p align="center">
+  <img src="pidjmail-preview-en.png" alt="Pidjmail — email, calendar, tasks, and chats in one Windows app" width="100%">
+</p>
 
-![Pidjmail in English with sample mail](pidjmail-modern-en.png)
-
-## New in 0.7.15
-
-- In large mailboxes, filters, grouping by sender and replies now use a window of rows near the open message. Sent and Archive also load as you scroll.
-- Turn on **Lightweight chats** under **Settings → Memory** for Telegram and VK WorkSpace. Large photos with fixed dimensions can be unloaded far from the viewport. Scrolling back may download them again.
-- Press **Ctrl+Shift+M** to see memory by process. Enable automatic cache cleanup at the threshold and optionally list Telegram and VK WorkSpace separately in local spike reports.
-- Press **Ctrl+K** for commands, mail and attachment search, contacts, new tasks and update checks. Before installation Pidjmail verifies the SHA-256 digest from GitHub and makes a backup. You can return to the previous release.
-- The attachment center has filters, version history by filename, content comparison and ZIP export. Prepare a file for dragging from a message into a chat, then confirm sending in the chat.
-- Set a private reply deadline when composing. Pidjmail also checks for missing attachments, blank subjects, potential duplicates and unfamiliar external addresses on mixed recipient lists.
-
-[Release notes and checksum](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/tag/v0.7.15) · [What stays on your computer](PRIVACY.md)
+Pidjmail brings your email, calendar, contacts, task boards, and everyday work chats together in one fast Windows app — so you do not have to jump between dozens of browser tabs all day.
 
 ## Features
 
-- Multiple IMAP/SMTP accounts, a unified inbox, folders, search and read receipts.
-- Drafts, replies, forwarding, image signatures and scheduled sending.
-- PDF, image, spreadsheet and Word previews; individual downloads or one ZIP.
-- Calendar, contacts, task boards and two configurable workspace panes.
-- VK WorkSpace, Google Chat, Telegram, WhatsApp and MAX panels.
-- Optional Pidjmail AI assistant, running locally or through a service you choose.
-- Russian and English interface, with light and dark themes.
+- Connect several email accounts at once with a unified inbox, folders, instant search, drafts, signatures, and scheduled sending.
+- Built-in viewer for PDF files, images, spreadsheets, and Word documents — plus a handy Attachment Center to find or save files together.
+- Smart reminders: mark an email as “Waiting for reply” and get gentle warnings before sending if you forgot an attachment or a subject line.
+- Calendar, contacts, and task boards right alongside your mail.
+- Open Telegram, WhatsApp, VK WorkSpace, Google Chat, and MAX in clean side panels — with a lightweight memory-saving mode for heavy chats.
+- Press `Ctrl+K` anytime to search emails and attachments, jump to contacts, create a task, or check for updates.
+- Optional AI helper that can run privately on your computer or through a service you choose.
+- Light and dark themes, English and Russian interface, with all your local data staying on your PC.
 
-## Install and update
+## Download
 
-Download the `.exe` installer from the [latest release](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/latest). Quit Pidjmail from its tray menu before updating, then install to the same folder. There is no need to remove your mail account.
+The latest version is available in Releases.
 
-The installer is unsigned, so Windows may show a warning. Automatic updates are not yet available.
+➡️ [Download the latest Pidjmail version](https://github.com/AdamAnomatik/Pidjmail-Releases/releases/latest)
 
-Before updating, back up your complete profile, including its key, browser data and all separate mail folders. Version 0.7.5 and earlier cannot read the new label change journal or the new cache for large attachments. To roll back, restore the backup you made before updating. A normal uninstall keeps the profile.
+[View all versions](https://github.com/AdamAnomatik/Pidjmail-Releases/releases) · [App website](https://adamanomatik.github.io/pidjmail/)
 
-## Things to know
+### What to download
 
-- Mail uses IMAP/SMTP with an app password; mail OAuth is not supported yet. Calendar and contacts are local.
-- Web chats and YouTube depend on provider and network availability; sign-in or calls may require a browser. Task reminders require the app to remain running, including in the tray.
-- New outgoing attachments: up to 30 files and 100 MB per message; your mail server also sets its own limit. Signatures allow up to 10 images of 5 MB each, 20 MB combined. Large incoming files can still be downloaded separately.
-- The optional Qwen download is about 2.3 GB and needs about 8 GB of RAM. You can instead connect a trusted local server or pick an existing GGUF file. Cloud requests send data to your chosen service and may incur charges.
+- `Pidjmail-Setup-x.y.z-x64.exe` — application installer.
+- `Pidjmail-Setup-x.y.z-x64.exe.sha256` — optional verification file for the installer.
 
-[Help and bug reports](SUPPORT.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [MCP setup, Russian](MCP.ru.md)
+## System requirements
+
+- Windows 10 or Windows 11 (64-bit).
+- Everything needed is already included — nothing extra to download or install.
+
+## Installation
+
+1. Download the latest `Pidjmail-Setup-x.y.z-x64.exe` file.
+2. Run the installer and follow a few quick steps.
+3. Open Pidjmail from the Start menu and add your email account.
+
+Before updating, simply close Pidjmail from the system tray and run the new installer — your accounts, messages, and settings stay intact.
+
+## Feedback
+
+Found a problem or have an idea?
+
+➡️ [Create an issue](https://github.com/AdamAnomatik/Pidjmail-Releases/issues/new) · [Changelog](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Support](SUPPORT.md)
+
+![Language](https://img.shields.io/badge/Language-C%23-512BD4?logo=csharp&logoColor=white)
+![Framework](https://img.shields.io/badge/Framework-.NET-512BD4?logo=dotnet&logoColor=white)
+![UI](https://img.shields.io/badge/UI-WPF-0078D4)
